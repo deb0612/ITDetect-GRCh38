@@ -71,7 +71,7 @@ Licensed under the MIT terms in [LICENSE](LICENSE). This is derived from the MIT
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25477468.svg)](https://doi.org/10.5281/zenodo.25477468)
 
-Citation metadata and contributor names should be taken from the Zenodo record. The DOI was supplied by the repository maintainer; it is included here as the version-specific archival identifier.
+**Software extension author:** Hsu PC. GitHub citation metadata is provided in [CITATION.cff](CITATION.cff). The DOI was supplied by the repository maintainer; confirm that the Zenodo record's creator metadata also displays **Hsu PC** (GitHub edits do not automatically change existing Zenodo metadata).
 
 **Source release:** [v1.0.4-R01](https://github.com/deb0612/ITDetect-GRCh38/releases/tag/v1.0.4-R01).
 
