@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived v1.0.4-R01 release DOI."
+title: "ITDetect-GRCh38: Net Insertion Length Correction"
+type: software
+authors:
+  - family-names: "Hsu"
+    given-names: "PC"
+version: "1.0.4-R01"
+date-released: 2026-12-21
+doi: 10.5281/zenodo.25477468
+url: https://github.com/deb0612/ITDetect-GRCh38
+repository-code: https://github.com/deb0612/ITDetect-GRCh38
+license: MIT
