@@ -1,0 +1,17 @@
+{
+  "creators": [
+    {
+      "name": "Hsu, PC"
+    }
+  ],
+  "title": "ITDetect-GRCh38 v1.0.4-R01 — Net Insertion Length Correction",
+  "description": "Unofficial GRCh38 extension and net insertion length correction for the MIT-licensed ITDetect software. Preserves original upstream copyright and attribution.",
+  "license": "MIT",
+  "keywords": [
+    "FLT3-ITD",
+    "GRCh38",
+    "ITDetect",
+    "bioinformatics",
+    "net insertion length"
+  ]
+}
