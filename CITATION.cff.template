@@ -1,0 +1,12 @@
+# Rename to CITATION.cff after you have confirmed the public author name(s).
+# Do not publish a citation file that invents creators or a DOI.
+cff-version: 1.2.0
+message: "If you use this software, please cite the tagged release DOI from Zenodo."
+title: "ITDetect-GRCh38: Net Insertion Length Correction"
+type: software
+version: "1.0.4-R01"
+date-released: 2026-12-21
+authors:
+  - family-names: REPLACE_WITH_FAMILY_NAME
+    given-names: REPLACE_WITH_GIVEN_NAME
+# doi: Add only after Zenodo actually generates a DOI
