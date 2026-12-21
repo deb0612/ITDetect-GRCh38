@@ -65,4 +65,13 @@ Licensed under the MIT terms in [LICENSE](LICENSE). This is derived from the MIT
 
 ## DOI and citation
 
-To receive a DOI, connect the public GitHub repository to Zenodo **before** publishing a GitHub release tagged `v1.0.4-R01`; see [GITHUB_ZENODO_RELEASE.md](GITHUB_ZENODO_RELEASE.md). The DOI is not assigned until Zenodo archives the actual published release. Complete author/affiliation metadata in Zenodo before using the resulting citation.
+**Archived GitHub release:** `v1.0.4-R01` (2026-12-21).
+
+**Zenodo DOI (reported for this release):** [10.5281/zenodo.25477468](https://doi.org/10.5281/zenodo.25477468).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25477468.svg)](https://doi.org/10.5281/zenodo.25477468)
+
+Citation metadata and contributor names should be taken from the Zenodo record. The DOI was supplied by the repository maintainer; it is included here as the version-specific archival identifier.
+
+**Source release:** [v1.0.4-R01](https://github.com/deb0612/ITDetect-GRCh38/releases/tag/v1.0.4-R01).
+
