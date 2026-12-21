@@ -1,0 +1,26 @@
+# Local/clinical research datasets and outputs
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.vcf.gz
+*.vcf.gz.tbi
+*.tar.gz
+results/
+logs/
+validation/
+private/
+archive/
+archived/
+manifest*/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+.env.*
+.DS_Store
