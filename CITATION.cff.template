@@ -9,4 +9,6 @@ date-released: 2026-12-21
 authors:
   - family-names: REPLACE_WITH_FAMILY_NAME
     given-names: REPLACE_WITH_GIVEN_NAME
-# doi: Add only after Zenodo actually generates a DOI
+doi: 10.5281/zenodo.25477468
+url: https://github.com/deb0612/ITDetect-GRCh38
+# Confirm contributor names and rename to CITATION.cff when verified.
